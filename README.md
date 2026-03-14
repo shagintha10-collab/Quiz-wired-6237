@@ -3,7 +3,7 @@
 Quiz Wired is a web application designed to help users test their knowledge across various categories like Technology, History, Science, and Geography.
 
 ##  Live Demo
-**[Insert Your GitHub Pages Link Here]**
+https://shagintha10-collab.github.io/Quiz-wired-6237/
 
 
 

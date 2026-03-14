@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary: #4f46e5;
+    --secondary: #1e1b4b;
+    --accent: #f59e0b;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fafc;
+    margin: 0;
+}
+
+.navbar {
+    background-color: var(--secondary);
+    border-bottom: 3px solid var(--primary);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(30, 27, 75, 0.8), rgba(30, 27, 75, 0.8)), 
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+    border-radius: 0 0 40px 40px;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+    padding: 12px 25px;
+    font-weight: 600;
+}
+
+.question-card {
+    border-left: 5px solid var(--primary);
+}
